@@ -54,14 +54,6 @@ Demo mode (no game required):
 python gui.py --demo
 ```
 
-### Option 2: Prebuilt Windows executable
-Download `CrimsonlandAimbot.exe` from the **Releases** page and verify its checksum:
-```powershell
-Get-FileHash .\CrimsonlandAimbot.exe -Algorithm SHA256
-# Expected: BAFC660A82167DB8779AD59427A8651238BB55F47ACCBE6A7370E3705A583DE3
-```
-*(Note: PyInstaller single-file executables occasionally trigger false positives in Windows Defender. If you prefer, simply run from source via `python gui.py`.)*
-
 ### Hotkeys
 | Key | Action |
 |---|---|
