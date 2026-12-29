@@ -4,6 +4,17 @@ An open-source, **strictly offline / single-player** educational tool for **Crim
 
 > **Disclaimer:** This project is for **offline single-player learning and reverse-engineering study only**. Do **not** use it with online leaderboards or submit modified runs. No game assets or copyrighted binaries are included.
 
+## Screenshots
+
+<img width="2559" height="1439" alt="Aimbot_Screenshjot" src="https://github.com/user-attachments/assets/ce077a2e-4bfc-4c01-94dd-48244cdf36c7" />
+<img width="427" height="973" alt="Aimbot_Gui" src="https://github.com/user-attachments/assets/91c55e51-7b03-45a2-ac62-822f033117ce" />
+
+## Why I actually built this
+
+Sure, it started as a reverse-engineering learning project — **but mainly I was just tired of standing around at the end of every level waiting for that one last, painfully slow bug to finally waddle onto my screen.**
+
+With the full-arena radar (plus the white off-screen direction ticks clinging to the camera box so you can spot lurkers outside your view), I can now politely sprint straight over to greet it myself instead. And well… **since I already had all the coordinates open anyway, I figured I might as well see if I could bolt on an aimbot too.** Quality of life: saved.
+
 ---
 
 ## Features
