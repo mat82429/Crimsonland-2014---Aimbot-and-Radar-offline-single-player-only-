@@ -11,7 +11,9 @@ An open-source, **strictly offline / single-player** educational tool for **Crim
 
 ## Why I actually built this
 
-Sure, it started as a reverse-engineering learning project — **but mainly I was just tired of standing around at the end of every level waiting for that one last, painfully slow bug to finally waddle onto my screen.**
+## Why I actually built this
+
+I grew up playing the **original 2003 Crimsonland** back in the day and kept coming back to it every few years. When I finally jumped over to the **2014 version**, I decided it was time to solve my oldest Crimsonland annoyance once and for all: **standing around at the end of a level waiting for that one last, painfully slow bug to finally waddle onto my screen.**
 
 With the full-arena radar (plus the white off-screen direction ticks clinging to the camera box so you can spot lurkers outside your view), I can now politely sprint straight over to greet it myself instead. And well… **since I already had all the coordinates open anyway, I figured I might as well see if I could bolt on an aimbot too.** Quality of life: saved.
 
